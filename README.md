@@ -28,4 +28,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/atharvchavan18-del/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/atharvchavan18-del/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/atharvchavan18-del/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/atharvchavan18-del/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 <!---LeetCode Topics End-->
